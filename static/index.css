@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 44rem; margin: auto; padding: 2rem; background: #20232a; color: #e0e4e8; }
+a { color: #8ac9ff; }
+h1 { color: #fff; }
+img { max-width: 100%; height: auto; }
+pre { overflow: auto; padding: 1rem; background: #30353e; border-radius: 0.4rem; }
+blockquote { border-left: 3px solid #8ac9ff; padding-left: 1rem; }
+a:focus-visible { outline: 2px solid; outline-offset: 4px; }
